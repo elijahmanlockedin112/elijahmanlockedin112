@@ -1,4 +1,4 @@
-#Elijah Anderson
+# Elijah Anderson
 
 I am a 9th grader attending Lowndes High School. I am interested in using technology to strengthen and improve the educational system. Specifically, the use of AI and machine learning to hyperoptimize learning systems is extremely interesting to me.
 
