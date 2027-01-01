@@ -1,4 +1,4 @@
-# Hey, I'm **Elijah!** 👋
+# Hey, I'm [**Elijah!**](https://www.byelijah.com) 👋
 
 I like using [Artificial Intelligence](https://www.britannica.com/technology/artificial-intelligence) and [Educational Neuroscience](https://www.waldenu.edu/news-and-events/what-is-neuroeducation) to make learning more fun, efficient, and engaging. 
 
@@ -18,12 +18,8 @@ I like understanding how systems work so that I can make them better. I have a d
 ![Agentic Engineering](https://img.shields.io/badge/Agentic_Engineering-303030?style=for-the-badge)
 
 ## 🚀 Projects
-|Project|Purpose|
-|-------|-------|
-|[ai-playground](https://github.com/elijahmanlockedin112/ai-playground)|To Experiment with AI and AI Collaboration|
-|[Webmaster](https://github.com/elijahmanlockedin112/webmaster)|A completely hand-made website, in progress, for a TSA competition|
-|[Python Sidequest](https://github.com/elijahmanlockedin112/python-sidequests)|Used to help me learn python basics, using AI and educational neuroscience|
-|[Cafe Unlimited](https://github.com/elijahmanlockedin112/cafeunlimited)|First ever completely hand-made website, Claude only helped with debugging|
+* [ByElijah.com](https://byelijah.com) 
+    * My portfolio website where you can view my projects!
 
 ## 📚 Currently Learning
 
